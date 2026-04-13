@@ -1,0 +1,510 @@
+✅ Using device: cuda:2
+
+Sample 1
+▶ Ground Truth : 𛉍𛇓𛋅𛉖𛈖𛈥𛆨
+▶ Prediction   : 𛉍𛇓𛋅𛈨𛆥𛊨
+✅ Correct non-gibberish characters (3 / 7): 𛉍𛇓𛋅
+
+Sample 2
+▶ Ground Truth : 𛊪𛅽𛈌𛋙𛋜𛆱𛈿𛇵𛆙𛆿
+▶ Prediction   : 𛊪𛅽𛈌𛋙𛆱𛇵
+✅ Correct non-gibberish characters (4 / 10): 𛊪𛅽𛈌𛋙
+
+Sample 3
+▶ Ground Truth : 𛅳𛇏𛆱𛇼𛆤𛈷𛇼
+▶ Prediction   : 𛅳𛇏𛆱𛈤𛊷
+✅ Correct non-gibberish characters (3 / 7): 𛅳𛇏𛆱
+
+Sample 4
+▶ Ground Truth : 𛆞𛊖𛉱𛇈𛋥𛈤𛋩𛇏𛋀𛋚
+▶ Prediction   : 𛆞𛊖𛉱𛇈𛋥𛈤𛀀
+✅ Correct non-gibberish characters (6 / 10): 𛆞𛊖𛉱𛇈𛋥𛈤
+
+Sample 5
+▶ Ground Truth : 𛊵𛉟𛈘𛊻𛆨𛈶𛊻𛊰𛇏𛇩𛇯𛈌𛉩𛋣
+▶ Prediction   : 𛇌𛊨𛉱𛅺
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 6
+▶ Ground Truth : 𛆞𛇁𛆳𛋩𛊌𛈤𛊷𛊌𛇤𛇣
+▶ Prediction   : 𛆞𛇁𛋳𛊌𛈤
+✅ Correct non-gibberish characters (2 / 10): 𛆞𛇁
+
+Sample 7
+▶ Ground Truth : 𛆼𛆥𛆼𛋥𛉩𛋆𛇝
+▶ Prediction   : 𛆼𛅥𛈼𛋩𛉆𛇝
+✅ Correct non-gibberish characters (1 / 7): 𛆼
+
+Sample 8
+▶ Ground Truth : 𛇈𛈚𛈌𛈣𛉢𛋐𛆕𛊌𛇤𛈌𛅸𛆽𛇄𛋂
+▶ Prediction   : 𛅿𛇖𛈀𛋀𛉽𛆳𛊸𛊱𛂈
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 9
+▶ Ground Truth : 𛆄𛆱𛉑𛉅𛊝𛇩𛆭𛉿
+▶ Prediction   : 𛆄𛇱𛉑𛊝𛈿
+✅ Correct non-gibberish characters (2 / 8): 𛆄𛉑
+
+Sample 10
+▶ Ground Truth : 𛆓𛆈𛆨𛈺𛉌𛅽𛉞𛊸𛉴𛊄𛈶𛋥𛈬𛋂
+▶ Prediction   : 𛈤𛆈𛊤𛇿𛉨𛋭𛊱𛂳𛈒𛆒
+✅ Correct non-gibberish characters (1 / 14): 𛆈
+
+Sample 11
+▶ Ground Truth : 𛈚𛇂𛊢𛆧𛆳𛆠𛇙𛆸𛊙𛆱𛉆𛆳𛊎𛈛
+▶ Prediction   : 𛈚𛇂𛊢𛆧
+✅ Correct non-gibberish characters (4 / 14): 𛈚𛇂𛊢𛆧
+
+Sample 12
+▶ Ground Truth : 𛋳𛆝𛆹𛈀𛆉𛊘𛉘𛈐𛋙𛋋𛇊𛈄𛇀𛊌
+▶ Prediction   : 𛋳𛆝𛅹𛈀𛉉𛊘𛇙𛄄𛀀
+✅ Correct non-gibberish characters (4 / 14): 𛋳𛆝𛈀𛊘
+
+Sample 13
+▶ Ground Truth : 𛋊𛉹𛋔𛋓𛊚𛇾
+▶ Prediction   : 𛋊𛉹𛊚𛇾
+✅ Correct non-gibberish characters (2 / 6): 𛋊𛉹
+
+Sample 14
+▶ Ground Truth : 𛆌𛇤𛇏𛆈𛆉𛋳𛊔𛇷𛋶𛋔𛇾𛇝𛇈𛈛
+▶ Prediction   : 𛆌𛇤𛈈𛉉𛋳𛊔
+✅ Correct non-gibberish characters (2 / 14): 𛆌𛇤
+
+Sample 15
+▶ Ground Truth : 𛈽𛇼𛅳𛋸𛆒𛊤𛊸
+▶ Prediction   : 𛈽𛇼𛅳𛋸𛆒𛊤
+✅ Correct non-gibberish characters (6 / 7): 𛈽𛇼𛅳𛋸𛆒𛊤
+
+Sample 16
+▶ Ground Truth : 𛉅𛋣𛉝𛈏𛉰𛉲𛇯
+▶ Prediction   : 𛉂𛆄𛈽𛇽
+✅ Correct non-gibberish characters (0 / 7): 
+
+Sample 17
+▶ Ground Truth : 𛆊𛇣𛆊𛆉𛆒𛅹𛆑𛈛𛈛𛅹𛇣𛇈𛊸𛊤
+▶ Prediction   : 𛆊𛇣𛆒𛈒𛅹𛈛𤇈𛊸
+✅ Correct non-gibberish characters (2 / 14): 𛆊𛇣
+
+Sample 18
+▶ Ground Truth : 𛉰𛋀𛉊𛇤𛆁𛆋𛆙𛆁𛆹𛊘𛇛𛅸𛆈𛈣
+▶ Prediction   : 𛉰𛋀𛈊𛇤𛆁𛆒𛁁𛊘𛅸𛈒
+✅ Correct non-gibberish characters (4 / 14): 𛉰𛋀𛇤𛆁
+
+Sample 19
+▶ Ground Truth : 𛇯𛇈𛆊𛊜𛇯𛈛
+▶ Prediction   : 𛇯𛈈𛆊𛊜
+✅ Correct non-gibberish characters (3 / 6): 𛇯𛆊𛊜
+
+Sample 20
+▶ Ground Truth : 𛋫𛉊𛋍𛋍𛋴𛋴
+▶ Prediction   : 𛋫𛉊𛈴𛊋𛆒
+✅ Correct non-gibberish characters (2 / 6): 𛋫𛉊
+
+Sample 21
+▶ Ground Truth : 𛊌𛆤𛆳𛅽𛆻𛈗𛉓𛆳𛇶𛈣
+▶ Prediction   : 𛊌𛆤𛇳𛅽𛈗𛉓
+✅ Correct non-gibberish characters (3 / 10): 𛊌𛆤𛅽
+
+Sample 22
+▶ Ground Truth : 𛆼𛆸𛊐𛆦𛋛𛆼𛆸𛊐𛈨𛉊
+▶ Prediction   : 𛇂𛊸𛈢
+✅ Correct non-gibberish characters (0 / 10): 
+
+Sample 23
+▶ Ground Truth : 𛆄𛋟𛇕𛇈𛆳𛆄𛊗𛉝𛊂
+▶ Prediction   : 𛆄𛋟𛇕𛈈𛊗𛉝𛂂
+✅ Correct non-gibberish characters (3 / 9): 𛆄𛋟𛇕
+
+Sample 24
+▶ Ground Truth : 𛋷𛇣𛅳𛆃𛋳𛆖𛇰
+▶ Prediction   : 𛋷𛇣𛅳𛆃𛊳𛰖
+✅ Correct non-gibberish characters (4 / 7): 𛋷𛇣𛅳𛆃
+
+Sample 25
+▶ Ground Truth : 𛈒𛆻𛆒𛆭𛈁𛊙𛇐𛊰𛉘𛉶
+▶ Prediction   : 𛈒𛆻𛆒𛈁𛊙𛇐𛋰𛉘
+✅ Correct non-gibberish characters (3 / 10): 𛈒𛆻𛆒
+⚠️ CER > 1 at sample 26: Distance=16, Ref length=10
+
+Sample 26
+▶ Ground Truth : 𛊭𛋋𛇏𛈢𛉤𛆚𛅵𛆳𛇄𛇯
+▶ Prediction   : 𛊪𛇤𛆤𛈤 namespace𛉝𛈒
+✅ Correct non-gibberish characters (0 / 10): 
+
+Sample 27
+▶ Ground Truth : 𛇪𛋈𛊤𛇐𛊤𛇽𛇎𛇩𛆃𛊤𛇣𛇁𛊤𛈉
+▶ Prediction   : 𛇪𛋈𛊤𛈤𛆩𛃃𛉤
+✅ Correct non-gibberish characters (3 / 14): 𛇪𛋈𛊤
+
+Sample 28
+▶ Ground Truth : 𛉻𛋟𛅳𛈽𛆆𛆉𛉄𛈌𛊥𛊵
+▶ Prediction   : 𛉻𛋟𛅳𛈽𛆆𛇉𛄄𛊥
+✅ Correct non-gibberish characters (5 / 10): 𛉻𛋟𛅳𛈽𛆆
+
+Sample 29
+▶ Ground Truth : 𛇠𛈌𛈶𛆭𛆱𛇄𛆦𛆱𛈈𛈔
+▶ Prediction   : 𛇈𛈶𛱩𛉱𛊝𛋪𛈒
+✅ Correct non-gibberish characters (0 / 10): 
+
+Sample 30
+▶ Ground Truth : 𛆌𛆞𛋳𛈤𛇂
+▶ Prediction   : 𛆌𛋳𛈤𛇂
+✅ Correct non-gibberish characters (1 / 5): 𛆌
+
+Sample 31
+▶ Ground Truth : 𛅲𛆇𛆈𛆤𛅲𛈖𛋉𛅴𛆇𛊸𛆑𛈅𛋜𛆝
+▶ Prediction   : 𛅲𛆇𛈈𛲖𛋉𛉉𛊇
+✅ Correct non-gibberish characters (2 / 14): 𛅲𛆇
+
+Sample 32
+▶ Ground Truth : 𛇰𛊭𛊻𛉅
+▶ Prediction   : 𛇰𛊭𛉅
+✅ Correct non-gibberish characters (2 / 4): 𛇰𛊭
+
+Sample 33
+▶ Ground Truth : 𛆞𛇉𛇄𛇛𛋅𛆱𛇄𛈒
+▶ Prediction   : 𛆞𛇉𛋅𛈒𛄄
+✅ Correct non-gibberish characters (2 / 8): 𛆞𛇉
+
+Sample 34
+▶ Ground Truth : 𛊟𛈺𛈥𛇠𛊼𛈵𛈺𛋈𛇠𛆗
+▶ Prediction   : 𛊟𛈺𛋥𛇠𛉼𛆈𗇠
+✅ Correct non-gibberish characters (3 / 10): 𛊟𛈺𛇠
+
+Sample 35
+▶ Ground Truth : 𛉩𛋡𛊨𛈣𛊟𛊚𛆰𛇪𛊗𛆹
+▶ Prediction   : 𛉩𛋡𛊨𛈣𛆚𛰰𛇪
+✅ Correct non-gibberish characters (4 / 10): 𛉩𛋡𛊨𛈣
+
+Sample 36
+▶ Ground Truth : 𛆤𛇁𛅻𛉘𛆱𛇭𛊻𛆃
+▶ Prediction   : 𛆤𛇁𛅻𛉘
+✅ Correct non-gibberish characters (4 / 8): 𛆤𛇁𛅻𛉘
+
+Sample 37
+▶ Ground Truth : 𛆑𛇥𛊯𛆈𛆴𛆓𛈖𛇄𛊸𛆔
+▶ Prediction   : 𛇁𛅳𛊽𛈱𛉝𛋪𛂂𛈒
+✅ Correct non-gibberish characters (0 / 10): 
+
+Sample 38
+▶ Ground Truth : 𛉺𛈿𛊵𛇵𛋗𛈨𛋱𛆑𛉍𛊭
+▶ Prediction   : 𛉺𛈿𛊵𛇗𛋗𛱱𛆑𛈒
+✅ Correct non-gibberish characters (4 / 10): 𛉺𛈿𛊵𛋗
+
+Sample 39
+▶ Ground Truth : 𛆳𛆱𛈶𛊲𛇮𛆹𛈽𛆈𛊎𛆸𛆧
+▶ Prediction   : 𛆳𛈱𛊲𛇮𛅹𛋈
+✅ Correct non-gibberish characters (1 / 11): 𛆳
+
+Sample 40
+▶ Ground Truth : 𛇏𛆳𛇥𛋂𛈶𛇚𛈤𛇾
+▶ Prediction   : 𛇏𛆳𛋥𛂂𛈶𛊚𛅾
+✅ Correct non-gibberish characters (3 / 8): 𛇏𛆳𛈶
+
+Sample 41
+▶ Ground Truth : 𛉢𛊻𛇓𛉉𛈨𛋆
+▶ Prediction   : 𛉢𛊻𛇓𛈉𛆨𛋨
+✅ Correct non-gibberish characters (3 / 6): 𛉢𛊻𛇓
+
+Sample 42
+▶ Ground Truth : 𛉩𛋆𛈨𛇴𛉢𛉖𛈍𛆻
+▶ Prediction   : 𛉩𛋆𛈨𛇴𛆻
+✅ Correct non-gibberish characters (4 / 8): 𛉩𛋆𛈨𛇴
+
+Sample 43
+▶ Ground Truth : 𛋆𛇶𛈆𛆤𛅽𛊵𛇥𛆓𛆃𛅳
+▶ Prediction   : 𛋆𛇶𛈆𛅽𛊵𛆓𛃃
+✅ Correct non-gibberish characters (3 / 10): 𛋆𛇶𛈆
+
+Sample 44
+▶ Ground Truth : 𛆇𛈀𛊭𛇏𛉵𛆬𛈚𛋰𛊘𛆼𛇙𛇈𛇙𛇤
+▶ Prediction   : 𛆇𛈀𛊭𛇏𛉵𛋚𛊱𛆒
+✅ Correct non-gibberish characters (5 / 14): 𛆇𛈀𛊭𛇏𛉵
+
+Sample 45
+▶ Ground Truth : 𛈕𛋜𛈕𛆑𛇤𛇐𛉬𛆜𛋜𛋙𛇚𛆽𛆒𛋆
+▶ Prediction   : 𛈕𛋜𛆕𛇤𛉬𛅽𛆒𛈒
+✅ Correct non-gibberish characters (2 / 14): 𛈕𛋜
+
+Sample 46
+▶ Ground Truth : 𛋔𛉂𛋓𛇙𛇃𛅳𛉓𛉎𛊻𛈊
+▶ Prediction   : 𛋔𛉂𛇙𛃃𛅳𛊻𛈊
+✅ Correct non-gibberish characters (2 / 10): 𛋔𛉂
+
+Sample 47
+▶ Ground Truth : 𛆂𛅽𛈁𛈍𛉾
+▶ Prediction   : 𛆂𛅽𛈁𛇍𛉾
+✅ Correct non-gibberish characters (4 / 5): 𛆂𛅽𛈁𛉾
+
+Sample 48
+▶ Ground Truth : 𛉟𛇈𛋆𛋊𛆊𛅱𛇠𛇯𛊡𛋓𛆤𛉈𛆳𛇮
+▶ Prediction   : 𛇤𛅱𛈀𛊿𛉃
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 49
+▶ Ground Truth : 𛈄𛉄𛈽𛈌𛊄𛋥𛋔𛇀𛉤𛆤𛈬
+▶ Prediction   : 𛈄𛉂𛅽𛊄𛋔𛇔𛆬
+✅ Correct non-gibberish characters (1 / 11): 𛈄
+
+Sample 50
+▶ Ground Truth : 𛊈𛉟𛇾𛆝𛇾𛋟𛅳𛉊𛇭𛇮𛆝𛆦𛇮𛋟
+▶ Prediction   : 𛊈𛉟𛇾𛆝
+✅ Correct non-gibberish characters (4 / 14): 𛊈𛉟𛇾𛆝
+
+Sample 51
+▶ Ground Truth : 𛅻𛈉𛆔𛇄𛇮𛉑𛋗𛊭𛆨𛅹
+▶ Prediction   : 𛅻𛈉𛆔𛇄𛉮𛋗𛊭𛈒
+✅ Correct non-gibberish characters (4 / 10): 𛅻𛈉𛆔𛇄
+
+Sample 52
+▶ Ground Truth : 𛉟𛊵𛈷𛈶𛆺𛈁𛊝
+▶ Prediction   : 𛉟𛊵𛈷𛆺𛁁𛇁
+✅ Correct non-gibberish characters (3 / 7): 𛉟𛊵𛈷
+
+Sample 53
+▶ Ground Truth : 𛆳𛊗𛋗𛇏𛆭𛋉𛇀𛈤𛆧𛈛𛇥𛇠𛇏𛈌
+▶ Prediction   : 𛆳𛊗𛋋𛇏𛆒𛈭𛀀𛉤
+✅ Correct non-gibberish characters (3 / 14): 𛆳𛊗𛇏
+
+Sample 54
+▶ Ground Truth : 𛆼𛊻𛆌𛉌𛉺𛉜𛆤𛆉𛆦𛉭𛋥
+▶ Prediction   : 𛆼𛊻𛇌𛉌𛈤𛋥𛈒
+✅ Correct non-gibberish characters (3 / 11): 𛆼𛊻𛉌
+
+Sample 55
+▶ Ground Truth : 𛇪𛇊𛊜𛋫𛋇𛆙𛇄𛆳𛋐𛉾
+▶ Prediction   : 𛇪𛊜𛋫𛈇𛆙𛉐
+✅ Correct non-gibberish characters (1 / 10): 𛇪
+
+Sample 56
+▶ Ground Truth : 𛇏𛊯𛆷𛋪𛇰𛇤𛈌𛊤
+▶ Prediction   : 𛇏𛊯𛆷𛋪𛉰𛈌𛅤
+✅ Correct non-gibberish characters (4 / 8): 𛇏𛊯𛆷𛋪
+
+Sample 57
+▶ Ground Truth : 𛉘𛈅𛋙𛊢𛈁𛊭𛊉𛅿𛈻𛈖𛇏𛇳𛆐
+▶ Prediction   : 𛉘𛈅𛋙𛊢𛁁𛇏𛆐
+✅ Correct non-gibberish characters (4 / 13): 𛉘𛈅𛋙𛊢
+
+Sample 58
+▶ Ground Truth : 𛆱𛈾𛋫𛆱𛈿𛇋𛋙𛊯𛊯𛋆𛅸𛉸𛊫𛊫
+▶ Prediction   : 𛉹𛇤𛋙𛅼𛈒𛆒𛊱
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 59
+▶ Ground Truth : 𛇾𛇃𛆺𛆸𛈶𛉎𛊟𛉟𛊭𛆤
+▶ Prediction   : 𛇾𛊃𛆺𛈶𛉎𛋭𛈒
+✅ Correct non-gibberish characters (2 / 10): 𛇾𛆺
+
+Sample 60
+▶ Ground Truth : 𛋘𛆱𛋝𛇏𛋗𛆑𛈣𛇾𛆼𛈽
+▶ Prediction   : 𛋘𛆱𛊝𛇏𛈣𛅼
+✅ Correct non-gibberish characters (3 / 10): 𛋘𛆱𛇏
+
+Sample 61
+▶ Ground Truth : 𛅰𛇣𛇚𛇏𛊄𛆖𛇀𛅱𛇣𛇚𛇏𛊄𛉍𛇘
+▶ Prediction   : 𛈻𛆌𛊈𛉀𛇫𛂂𛋂𛈒
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 62
+▶ Ground Truth : 𛊐𛆑𛆷𛆞𛆱𛆑𛈩𛇽
+▶ Prediction   : 𛊐𛆑𛱱𛉩𛈽𛇽
+✅ Correct non-gibberish characters (2 / 8): 𛊐𛆑
+
+Sample 63
+▶ Ground Truth : 𛆤𛆠𛊤𛋷𛊙𛇈𛉲
+▶ Prediction   : 𛆤𛇠𛊷𛋙𛈷𛉲
+✅ Correct non-gibberish characters (1 / 7): 𛆤
+
+Sample 64
+▶ Ground Truth : 𛊹𛋀𛋂𛉂𛅳𛉛𛅿𛊹𛋀𛅾𛉂𛅳𛆳𛇷
+▶ Prediction   : 𛊹𛋀𛂂𛉛𛅳 𛇂
+✅ Correct non-gibberish characters (3 / 14): 𛊹𛋀𛅳
+
+Sample 65
+▶ Ground Truth : 𛆱𛊸𛋥𛉹𛋪𛇼𛊂𛋪𛇳𛊤
+▶ Prediction   : 𛆱𛊸𛋥𛉹𛇪𛂂𛈳
+✅ Correct non-gibberish characters (4 / 10): 𛆱𛊸𛋥𛉹
+
+Sample 66
+▶ Ground Truth : 𛉚𛆖𛉹𛈌𛉉𛆳𛇂𛇼𛈡𛆭𛆈𛇮𛇐𛇤
+▶ Prediction   : 𛈰𛇴𛅸𛆿𛉱
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 67
+▶ Ground Truth : 𛆓𛆃𛆚𛅺𛈬𛋶𛈯𛆤𛅽𛇾𛇏𛉓𛉿𛈁
+▶ Prediction   : 𛆓𛇚𛈺𛋶𛉓𛁁
+✅ Correct non-gibberish characters (1 / 14): 𛆓
+
+Sample 68
+▶ Ground Truth : 𛊌𛈌𛊻𛅸𛉹𛉝𛆦𛉝𛆈𛇾𛇃𛈌𛊻𛇏
+▶ Prediction   : 𛈌𛅸𛉹𛆝𛇈𛃃
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 69
+▶ Ground Truth : 𛉘𛆤𛈼𛈼𛅻𛊉𛆱𛆹𛅳𛇁𛉎𛇚𛇰𛊻𛇹𛊝
+▶ Prediction   : 𛉘𛆤𛈼𛅼𛊻𛱱𛇳𛁁𛰰𛋻
+✅ Correct non-gibberish characters (3 / 16): 𛉘𛆤𛈼
+
+Sample 70
+▶ Ground Truth : 𛈉𛉸𛇠𛈘𛇏𛆭𛅾𛋫𛆚𛆣
+▶ Prediction   : 𛈉𛉸𛇠𛆭𛅾𛋫𛊚
+✅ Correct non-gibberish characters (3 / 10): 𛈉𛉸𛇠
+
+Sample 71
+▶ Ground Truth : 𛋆𛉡𛊢𛇕𛇮𛈂𛈶
+▶ Prediction   : 𛋆𛉡𛊢𛇕𛈂𛅶
+✅ Correct non-gibberish characters (4 / 7): 𛋆𛉡𛊢𛇕
+
+Sample 72
+▶ Ground Truth : 𛆢𛅳𛆃𛆍𛆺𛇯𛇯𛋆
+▶ Prediction   : 𛆢𛅳𛃃𛇺𛋯
+✅ Correct non-gibberish characters (2 / 8): 𛆢𛅳
+
+Sample 73
+▶ Ground Truth : 𛆃𛊭𛉹𛇈𛆳𛆱
+▶ Prediction   : 𛆃𛊭𛉹𛇈𛅳𛱱
+✅ Correct non-gibberish characters (4 / 6): 𛆃𛊭𛉹𛇈
+
+Sample 74
+▶ Ground Truth : 𛅱𛈖𛆳𛆄𛋀𛉿𛉝𛊢𛇈𛉛𛈾𛇗𛈖𛇁
+▶ Prediction   : 𛅱𛈖𛆳𛇄𛋀𛉿𛊝
+✅ Correct non-gibberish characters (5 / 14): 𛅱𛈖𛆳𛋀𛉿
+
+Sample 75
+▶ Ground Truth : 𛊄𛅳𛉟𛇈𛆳𛈌𛇰
+▶ Prediction   : 𛊄𛅳𛉟𛇈𛆃𛈌
+✅ Correct non-gibberish characters (5 / 7): 𛊄𛅳𛉟𛇈𛈌
+
+Sample 76
+▶ Ground Truth : 𛊮𛊨𛋋𛇌𛆍𛉵𛇫𛆷𛇌𛆍𛇁
+▶ Prediction   : 𛊮𛋋𛇌𛆍𛉵𛈷
+✅ Correct non-gibberish characters (1 / 11): 𛊮
+
+Sample 77
+▶ Ground Truth : 𛊝𛈯𛇥𛇄𛋖𛆳𛉽𛇉
+▶ Prediction   : 𛊝𛈯𛇥𛋄𛆖𛅳𛉽
+✅ Correct non-gibberish characters (4 / 8): 𛊝𛈯𛇥𛉽
+
+Sample 78
+▶ Ground Truth : 𛇯𛊸𛊶𛆷𛋈𛅺𛇯𛈕𛋥𛆷𛈰𛊁
+▶ Prediction   : 𛇼
+✅ Correct non-gibberish characters (0 / 12): 
+
+Sample 79
+▶ Ground Truth : 𛊤𛊵𛆼𛇩𛋶𛋐𛋥𛅵𛆥𛈬
+▶ Prediction   : 𛊤𛆼𛇩𛅶𛋐𛈥𛆒𬆥
+✅ Correct non-gibberish characters (1 / 10): 𛊤
+
+Sample 80
+▶ Ground Truth : 𛈍𛇈𛅻𛇼𛊈𛋸𛋅𛋔
+▶ Prediction   : 𛆽𛅳𛋄
+✅ Correct non-gibberish characters (0 / 8): 
+
+Sample 81
+▶ Ground Truth : 𛋪𛊤𛊨𛈣𛆬𛊈𛆞𛇂𛉝𛇄𛆭𛈶𛉅𛉲𛋓
+▶ Prediction   : 𛋪𛊤𛈣𛆬𛇂𛉞𛄝
+✅ Correct non-gibberish characters (2 / 15): 𛋪𛊤
+
+Sample 82
+▶ Ground Truth : 𛇯𛆄𛉈𛇮𛈣𛋝𛇂𛊝𛋳𛉵𛊗𛊂𛈘𛇤
+▶ Prediction   : 𛇯𛆄𛉈𛈣𛋝𛂂𛊳𛅳
+✅ Correct non-gibberish characters (3 / 14): 𛇯𛆄𛉈
+
+Sample 83
+▶ Ground Truth : 𛆼𛇂𛆤𛆈𛊢𛇓𛇃𛅱𛇂𛊸𛆑𛊩𛋜𛆝
+▶ Prediction   : 𛆼𛇂𛈈𛊢𛋃𛅱𛂸𛉝
+✅ Correct non-gibberish characters (2 / 14): 𛆼𛇂
+⚠️ CER > 1 at sample 84: Distance=17, Ref length=11
+
+Sample 84
+▶ Ground Truth : 𛊸𛆑𛋵𛇰𛇰𛋪𛈠𛆑𛆗𛋛𛆖
+▶ Prediction   : 𛅳𛇤𛈤 Tycoon𛆀𛉕𛋓𛊜𛆒B𛈒
+✅ Correct non-gibberish characters (0 / 11): 
+
+Sample 85
+▶ Ground Truth : 𛇫𛈄𛈾𛊸𛉘𛅻𛈌
+▶ Prediction   : 𛇫𛈄𛊸𛉘𛅻
+✅ Correct non-gibberish characters (2 / 7): 𛇫𛈄
+
+Sample 86
+▶ Ground Truth : 𛊚𛇇𛋓𛊍𛆱𛇕𛉱𛉝
+▶ Prediction   : 𛊚𛇇𛋓𛆱𛉱
+✅ Correct non-gibberish characters (3 / 8): 𛊚𛇇𛋓
+
+Sample 87
+▶ Ground Truth : 𛅿𛈰𛈱𛇩𛇁𛊚𛋆𛉘𛈅𛆳𛉲𛇳𛆞𛇃𛇾𛈌
+▶ Prediction   : 𛅿𛈰𛇱𛆩𛊁𛉚𛋆𛃃
+✅ Correct non-gibberish characters (3 / 16): 𛅿𛈰𛋆
+
+Sample 88
+▶ Ground Truth : 𛆏𛋡𛈽𛊾𛅸𛇁𛊼𛇯𛈾𛊢
+▶ Prediction   : 𛆏𛋡𛈽𛊾𛅸𛇁
+✅ Correct non-gibberish characters (6 / 10): 𛆏𛋡𛈽𛊾𛅸𛇁
+
+Sample 89
+▶ Ground Truth : 𛈔𛉎𛉡𛇐𛉎𛇰
+▶ Prediction   : 𛈔𛉎𛊡𛇐𛋎
+✅ Correct non-gibberish characters (3 / 6): 𛈔𛉎𛇐
+
+Sample 90
+▶ Ground Truth : 𛈌𛉭𛇒𛋔𛆳𛈚𛆳𛈤
+▶ Prediction   : 𛈌𛉭𛇒𛋔𛆳
+✅ Correct non-gibberish characters (5 / 8): 𛈌𛉭𛇒𛋔𛆳
+
+Sample 91
+▶ Ground Truth : 𛆳𛇼𛈽𛈒𛆌𛆚𛊧
+▶ Prediction   : 𛆻𛇌𛅳𛈒𛱹𛈵𛉾
+✅ Correct non-gibberish characters (1 / 7): 𛈒
+
+Sample 92
+▶ Ground Truth : 𛅰𛆇𛆄𛆑𛆬𛇀𛈁𛅱𛆇𛆭𛋒𛆬𛋆𛊨
+▶ Prediction   : 𛅰𛆇𛊄𛈑𛋬𛇀𛁁
+✅ Correct non-gibberish characters (3 / 14): 𛅰𛆇𛇀
+
+Sample 93
+▶ Ground Truth : 𛆭𛊾𛅸𛇲𛉍𛊢𛈾
+▶ Prediction   : 𛈖𛆼𛇸𛅿𛊝𛉤𛋝
+✅ Correct non-gibberish characters (0 / 7): 
+
+Sample 94
+▶ Ground Truth : 𛅺𛈼𛋐𛈈𛊋𛊝𛆄
+▶ Prediction   : 𛅺𛈼𛋐𛊈𛇋𛆝𛈒𛄄
+✅ Correct non-gibberish characters (3 / 7): 𛅺𛈼𛋐
+
+Sample 95
+▶ Ground Truth : 𛉗𛇯𛇈𛉰𛈕𛊧𛆒𛇯𛅽𛊔
+▶ Prediction   : 𛉗𛇯𛋰𛈕𛊧𛆒𛅽曊
+✅ Correct non-gibberish characters (2 / 10): 𛉗𛇯
+
+Sample 96
+▶ Ground Truth : 𛋙𛋔𛈽𛅿𛇼𛈡𛆌
+▶ Prediction   : 𛋙𛈽𛇼𛊡𛆌
+✅ Correct non-gibberish characters (1 / 7): 𛋙
+
+Sample 97
+▶ Ground Truth : 𛋖𛅿𛉺𛉊𛋗𛊟𛆙𛆠𛆥𛇋𛊙𛇭𛋔𛆽
+▶ Prediction   : 𛅿𛉺𛈊𛊗𛇟𛆙
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 98
+▶ Ground Truth : 𛋶𛉰𛆨𛋔𛉼𛆼𛉻𛊪𛇏𛅿
+▶ Prediction   : 𛋶𛉰𛆨𛈔𛆒曆𛊪𛇏𛅿
+✅ Correct non-gibberish characters (3 / 10): 𛋶𛉰𛆨
+
+Sample 99
+▶ Ground Truth : 𛆼𛉊𛈤𛉓𛇥𛆱𛇮𛆼𛇏𛈤𛉓𛇥𛆱𛊝
+▶ Prediction   : 𛋶𛇜𛈸𛆣𛊃𛅳𛱸𛉙𛊱𛄈𛈒
+✅ Correct non-gibberish characters (0 / 14): 
+
+Sample 100
+▶ Ground Truth : 𛈄𛊪𛆼𛇹𛊤𛊐𛆻𛉿𛊐𛊪𛋐𛆌𛉸𛈐
+▶ Prediction   : 𛈄𛊪𛆼𛇹𛉐𛅻𛆒𛋐
+✅ Correct non-gibberish characters (4 / 14): 𛈄𛊪𛆼𛇹
+
+🧠 Character Error Rate (CER): 0.6735
+🎯 Exact Match Accuracy      : 0.0000
+✅ Character-level Accuracy  : 0.2352
+✅ Final CER: 0.673469387755102
+✅ Final Accuracy: 0.0
+✅ Final Character-level Accuracy: 0.23517978620019436
